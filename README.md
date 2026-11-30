@@ -96,11 +96,11 @@ Everything runs locally in your browser. No email content is sent to any server.
 
 ## 👥 Team
 
-| Name | Student ID | Role |
+| Name | Student ID |
 |---|---|---|
-| [Full Name] | [Student ID] | Leader, Fullstack |
-| [Full Name] | [Student ID] | Developer |
-| [Full Name] | [Student ID] | Tester, Documentation |
+| Cidan Albasith Rizqulloh | 001202500219 |
+| Faris Ananda Widodo | 001202500119 |
+| Muhammad Faiq Mukhtar | 001202500214 |
 
 Network Security — Final Exam Project, 2026.
 
