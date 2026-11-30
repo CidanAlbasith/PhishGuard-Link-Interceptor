@@ -94,16 +94,4 @@ Everything runs locally in your browser. No email content is sent to any server.
 - Gmail on desktop Chromium only.
 - Rule-based detection: it can miss new attack styles or flag unusual legitimate mail.
 
-## 👥 Team
 
-| Name | Student ID |
-|---|---|---|
-| Cidan Albasith Rizqulloh | 001202500219 |
-| Faris Ananda Widodo | 001202500119 |
-| Muhammad Faiq Mukhtar | 001202500214 |
-
-Network Security — Final Exam Project, 2026.
-
-## 📄 License
-
-[MIT](LICENSE)
